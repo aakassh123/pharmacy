@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalPageLayout
       title="Privacy Policy"
-      subtitle="How Healium collects, encrypts, protects, and handles Sensitive Personal Data or Information (SPDI), prescriptions, and health records in line with the IT Act, DPDP Act, and Google Healthcare Privacy Standards."
+      subtitle="How CityCare Pharmacy collects, encrypts, protects, and handles Sensitive Personal Data or Information (SPDI), prescriptions, and health records in line with the IT Act, DPDP Act, and Google Healthcare Privacy Standards."
       lastUpdated="December 2026"
       sections={[
         {
@@ -24,7 +24,7 @@ export default function PrivacyPolicyPage() {
         {
           heading: "3. No Health-Condition Remarketing or Ad Profiling",
           body: [
-            "In accordance with Google’s Healthcare and Medicines policy and applicable data privacy laws, Healium does NOT sell your health records, build personalized advertising remarketing lists based on medical conditions, or share prescription details with third-party ad networks.",
+            "In accordance with Google’s Healthcare and Medicines policy and applicable data privacy laws, CityCare Pharmacy does NOT sell your health records, build personalized advertising remarketing lists based on medical conditions, or share prescription details with third-party ad networks.",
           ],
         },
         {

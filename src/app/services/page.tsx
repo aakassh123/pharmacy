@@ -90,7 +90,7 @@ export default function ServicesPage() {
               Strict Restriction on Habit-Forming &amp; Controlled Drugs
             </h3>
             <p className="mt-1.5 text-[13.5px] leading-relaxed text-[#6b4d16]">
-              In compliance with the NDPS Act and CDSCO guidelines, Healium does not accept online orders for narcotic, psychotropic, or Schedule X substances. Emergency medical situations should always be directed to the nearest hospital or emergency helpline.
+              In compliance with the NDPS Act and CDSCO guidelines, CityCare Pharmacy does not accept online orders for narcotic, psychotropic, or Schedule X substances. Emergency medical situations should always be directed to the nearest hospital or emergency helpline.
             </p>
           </div>
         </div>

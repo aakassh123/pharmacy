@@ -35,7 +35,7 @@ export function AuthModal({
         </button>
 
         <h3 className="text-[22px] font-semibold tracking-[-0.02em] text-[#1e271f]">
-          {mode === "login" ? "Welcome back" : "Create your Healium account"}
+          {mode === "login" ? "Welcome back" : "Create your CityCare Pharmacy account"}
         </h3>
         <p className="mt-1.5 text-[13.5px] text-[#6a746b]">
           {mode === "login"
@@ -96,7 +96,7 @@ export function AuthModal({
         )}
 
         <p className="mt-5 text-center text-[12.5px] text-[#6d776e]">
-          {mode === "login" ? "New to Healium?" : "Already have an account?"}{" "}
+          {mode === "login" ? "New to CityCare Pharmacy?" : "Already have an account?"}{" "}
           <button
             type="button"
             onClick={() => {

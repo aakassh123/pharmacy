@@ -62,20 +62,20 @@ export function Footer() {
               Follow Us
             </h3>
             <div className="flex items-center gap-3">
-              <a
-                href="#facebook"
-                aria-label="Facebook"
+              <Link
+                href="/contact"
+                aria-label="Connect on Facebook"
                 className="flex h-9 w-9 items-center justify-center rounded-full bg-[#1877f2] text-white hover:scale-105 transition-transform"
               >
                 <Facebook className="h-4 w-4" />
-              </a>
-              <a
-                href="#instagram"
-                aria-label="Instagram"
+              </Link>
+              <Link
+                href="/contact"
+                aria-label="Connect on Instagram"
                 className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-tr from-[#f58529] via-[#dd2a7b] to-[#8134af] text-white hover:scale-105 transition-transform"
               >
                 <Instagram className="h-4 w-4" />
-              </a>
+              </Link>
               <a
                 href={`tel:${PHARMACY.phoneHref}`}
                 aria-label="WhatsApp / Call"
