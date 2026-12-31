@@ -15,17 +15,17 @@ export default function ContactPage() {
   return (
     <PageShell>
       {/* Top Banner */}
-      <section className="w-full medical-banner-bg border-b border-[#d5e7f7]">
+      <section className="w-full medical-banner-bg border-b border-[#E2E8F0]">
         <div className="mx-auto max-w-[1380px] px-5 md:px-8 lg:px-10 py-10 md:py-12">
-          <h1 className="text-[clamp(2rem,3.6vw,2.75rem)] font-bold tracking-[-0.025em] text-[#09315e]">
+          <h1 className="text-[clamp(2rem,3.6vw,2.75rem)] font-bold tracking-[-0.025em] text-[#172B3A]">
             Contact Us
           </h1>
-          <p className="mt-1.5 text-[14.5px] sm:text-[15px] text-[#415c76] max-w-[600px]">
+          <p className="mt-1.5 text-[14.5px] sm:text-[15px] text-[#64748B] max-w-[600px]">
             Visit our licensed medical store or contact our pharmacist desk for
             medicine stock checks, prescription refill timing, and dosage queries.
           </p>
-          <nav aria-label="Breadcrumb" className="mt-4 text-[13px] text-[#5c758f]">
-            <Link href="/" className="text-[#0b62b8] font-medium hover:underline">
+          <nav aria-label="Breadcrumb" className="mt-4 text-[13px] text-[#64748B]">
+            <Link href="/" className="text-[#16A36A] font-medium hover:underline">
               Home
             </Link>
             <span className="mx-2">›</span>
@@ -36,49 +36,49 @@ export default function ContactPage() {
 
       <section className="mx-auto max-w-[1380px] px-5 md:px-8 lg:px-10 py-10 md:py-12 space-y-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div className="rounded-2xl bg-white border border-[#dbe8f5] p-6 shadow-sm space-y-2">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#eaf3fc] text-[#0b62b8]">
+          <div className="rounded-2xl bg-white border border-[#E2E8F0] p-6 shadow-sm space-y-2">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E8F7EF] text-[#16A36A]">
               <MapPin className="h-5 w-5" />
             </span>
-            <p className="text-[15px] font-bold text-[#09315e] pt-1">Visit Our Store</p>
-            <p className="text-[13.5px] text-[#4c6680] leading-relaxed">{PHARMACY.address}</p>
+            <p className="text-[15px] font-bold text-[#172B3A] pt-1">Visit Our Store</p>
+            <p className="text-[13.5px] text-[#64748B] leading-relaxed">{PHARMACY.address}</p>
           </div>
 
-          <div className="rounded-2xl bg-white border border-[#dbe8f5] p-6 shadow-sm space-y-2">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#eaf7ee] text-[#1ea84c]">
+          <div className="rounded-2xl bg-white border border-[#E2E8F0] p-6 shadow-sm space-y-2">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E8F7EF] text-[#16A36A]">
               <Phone className="h-5 w-5" />
             </span>
-            <p className="text-[15px] font-bold text-[#09315e] pt-1">Call or Email</p>
-            <a href={`tel:${PHARMACY.phoneHref}`} className="block text-[15px] font-semibold text-[#0b62b8] tabular-nums">
+            <p className="text-[15px] font-bold text-[#172B3A] pt-1">Call or Email</p>
+            <a href={`tel:${PHARMACY.phoneHref}`} className="block text-[15px] font-semibold text-[#16A36A] tabular-nums">
               {PHARMACY.phone}
             </a>
-            <a href={`mailto:${PHARMACY.email}`} className="block text-[13px] text-[#4c6680] break-all">
+            <a href={`mailto:${PHARMACY.email}`} className="block text-[13px] text-[#64748B] break-all">
               {PHARMACY.email}
             </a>
           </div>
 
-          <div className="rounded-2xl bg-white border border-[#dbe8f5] p-6 shadow-sm space-y-2">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#eaf3fc] text-[#0b62b8]">
+          <div className="rounded-2xl bg-white border border-[#E2E8F0] p-6 shadow-sm space-y-2">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E8F7EF] text-[#16A36A]">
               <Clock className="h-5 w-5" />
             </span>
-            <p className="text-[15px] font-bold text-[#09315e] pt-1">Opening Hours</p>
-            <p className="text-[13.5px] text-[#4c6680]">{PHARMACY.hours}</p>
-            <p className="text-[13.5px] text-[#4c6680]">{PHARMACY.sundayHours}</p>
+            <p className="text-[15px] font-bold text-[#172B3A] pt-1">Opening Hours</p>
+            <p className="text-[13.5px] text-[#64748B]">{PHARMACY.hours}</p>
+            <p className="text-[13.5px] text-[#64748B]">{PHARMACY.sundayHours}</p>
           </div>
         </div>
 
-        <div className="rounded-2xl bg-white border border-[#dbe8f5] p-7 md:p-8 shadow-sm max-w-[780px]">
-          <h2 className="flex items-center gap-2 text-[20px] font-bold text-[#09315e]">
-            <Building2 className="h-5 w-5 text-[#0b62b8]" />
+        <div className="rounded-2xl bg-white border border-[#E2E8F0] p-7 md:p-8 shadow-sm max-w-[780px]">
+          <h2 className="flex items-center gap-2 text-[20px] font-bold text-[#172B3A]">
+            <Building2 className="h-5 w-5 text-[#16A36A]" />
             Send a Message
           </h2>
           {sent ? (
-            <div className="mt-5 rounded-xl bg-[#edf9f1] border border-[#cdebd7] p-6 text-center">
-              <CheckCircle2 className="mx-auto h-9 w-9 text-[#1ea84c]" />
-              <p className="mt-2 text-[15px] font-semibold text-[#09315e]">
+            <div className="mt-5 rounded-xl bg-[#E8F7EF] border border-[#E2E8F0] p-6 text-center">
+              <CheckCircle2 className="mx-auto h-9 w-9 text-[#16A36A]" />
+              <p className="mt-2 text-[15px] font-semibold text-[#172B3A]">
                 Enquiry submitted!
               </p>
-              <p className="mt-1 text-[13px] text-[#455e78]">
+              <p className="mt-1 text-[13px] text-[#64748B]">
                 Thank you, {name}. We will contact you shortly on {phone}.
               </p>
             </div>
@@ -97,7 +97,7 @@ export default function ContactPage() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Your Name"
-                  className="rounded-xl border border-[#d0e1f2] px-4 py-2.5 text-[14px] outline-none focus:border-[#0b62b8]"
+                  className="rounded-xl border border-[#E2E8F0] px-4 py-2.5 text-[14px] outline-none focus:border-[#16A36A]"
                 />
                 <input
                   type="tel"
@@ -105,7 +105,7 @@ export default function ContactPage() {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="Phone Number"
-                  className="rounded-xl border border-[#d0e1f2] px-4 py-2.5 text-[14px] outline-none focus:border-[#0b62b8]"
+                  className="rounded-xl border border-[#E2E8F0] px-4 py-2.5 text-[14px] outline-none focus:border-[#16A36A]"
                 />
               </div>
               <textarea
@@ -114,11 +114,11 @@ export default function ContactPage() {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder="Write your medicine enquiry or message..."
-                className="w-full rounded-xl border border-[#d0e1f2] px-4 py-2.5 text-[14px] outline-none focus:border-[#0b62b8]"
+                className="w-full rounded-xl border border-[#E2E8F0] px-4 py-2.5 text-[14px] outline-none focus:border-[#16A36A]"
               />
               <button
                 type="submit"
-                className="inline-flex items-center gap-2 rounded-full bg-[#0b62b8] px-7 py-3 text-[14px] font-semibold text-white hover:bg-[#084b90] cursor-pointer"
+                className="inline-flex items-center gap-2 rounded-full bg-[#16A36A] px-7 py-3 text-[14px] font-semibold text-white hover:bg-[#145C45] cursor-pointer"
               >
                 <Send className="h-4 w-4" />
                 Submit Enquiry

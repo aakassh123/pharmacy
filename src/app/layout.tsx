@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import { Preloader } from "@/components/Preloader";
+import { FloatingContactButtons } from "@/components/FloatingContactButtons";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -21,8 +23,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={plusJakartaSans.variable}>
-      <body className="font-sans antialiased bg-white text-[#102a43] overflow-x-hidden">
+      <body className="font-sans antialiased bg-[#F8FAF9] text-[#172B3A] overflow-x-hidden">
+        <Preloader />
         {children}
+        <FloatingContactButtons />
       </body>
     </html>
   );

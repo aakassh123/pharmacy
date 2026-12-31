@@ -2,11 +2,25 @@
 
 @theme inline {
   --font-sans: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --color-brand-blue: #0b62b8;
-  --color-brand-blue-dark: #084b90;
-  --color-brand-navy: #09315e;
-  --color-brand-green: #1ea84c;
-  --color-brand-ice: #edf5fc;
+  --color-medical-green: #16A36A;
+  --color-medical-green-dark: #145C45;
+  --color-medical-bg: #F8FAF9;
+  --color-medical-white: #FFFFFF;
+  --color-medical-light: #E8F7EF;
+  --color-medical-text: #172B3A;
+  --color-medical-muted: #64748B;
+  --color-medical-border: #E2E8F0;
+}
+
+:root {
+  --primary: #16A36A;
+  --primary-dark: #145C45;
+  --bg: #F8FAF9;
+  --surface: #FFFFFF;
+  --primary-light: #E8F7EF;
+  --text-main: #172B3A;
+  --text-muted: #64748B;
+  --border: #E2E8F0;
 }
 
 @layer base {
@@ -16,11 +30,31 @@
   }
 
   body {
-    background-color: #ffffff;
-    color: #102a43;
+    background-color: var(--bg);
+    color: var(--text-main);
     overflow-x: hidden;
     overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
+    position: relative;
+  }
+
+  /* Vibrant full-site medicine flat-lay background clearly visible around edges */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(248, 250, 249, 0.04) 0%,
+        rgba(248, 250, 249, 0.08) 100%
+      ),
+      url("/images/bg-medicines.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
   }
 
   img {
@@ -29,11 +63,29 @@
 }
 
 .medical-hero-bg {
-  background: linear-gradient(135deg, #f3f9ff 0%, #e4f1fd 55%, #d5e8fa 100%);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(248, 250, 249, 0.16) 45%,
+    rgba(232, 247, 239, 0.30) 100%
+  );
 }
 
 .medical-banner-bg {
-  background: linear-gradient(135deg, #eff6fd 0%, #dfeefc 100%);
+  background: linear-gradient(
+    135deg,
+    rgba(248, 250, 249, 0.20) 0%,
+    rgba(232, 247, 239, 0.30) 100%
+  );
+}
+
+@keyframes preloaderBar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
 }
 
 /* Subtle responsive entrance animations */

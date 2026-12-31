@@ -7,8 +7,8 @@ export default function AboutPage() {
   return (
     <PageShell>
       <section className="mx-auto max-w-[1380px] px-6 md:px-10 lg:px-12 pt-10 pb-6">
-        <div className="rounded-[28px] bg-[#006953] text-white p-8 md:p-11">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1 text-[12px] font-semibold text-[#e2fc2c]">
+        <div className="rounded-[28px] bg-[#16A36A] text-white p-8 md:p-11">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1 text-[12px] font-semibold text-[#E8F7EF]">
             <Building2 className="h-3.5 w-3.5" />
             Official Pharmacy Credentials
           </span>

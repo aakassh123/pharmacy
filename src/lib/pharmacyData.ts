@@ -19,24 +19,24 @@ export const PHARMACY = {
   sundayHours: "Sunday : 10:00 AM – 2:00 PM",
   licenses: [
     {
-      label: "Primary Pharmacy License (Form 20)",
-      licenseNumber: "DL-20-2024-004821",
+      label: "Form 20 — Retail Drug Licence",
+      licenseNumber: "UP-LKO-20-2024-004821",
       licenseHolder: "Rajesh Verma",
-      licenseType: "Retail Drug License — Form 20 (General Drugs)",
+      licenseType: "Retail Drug Licence — Form 20 (Rule 61(1))",
       issuingAuthority:
-        "Office of the Licensing Authority, Food Safety & Drug Administration, Lucknow Division, Uttar Pradesh – 226001, India",
+        "Assistant Commissioner (Drug), Food Safety & Drug Administration, Lucknow Division, Uttar Pradesh – 226001",
       issueDate: "01 Apr 2024",
       validUntil: "31 Mar 2029",
       lastUpdated: "31 Dec 2026",
       address: "Shop No. 14, Ground Floor, Health Plaza, Gomti Nagar, Lucknow, Uttar Pradesh – 226010",
     },
     {
-      label: "Biological Drugs License (Form 21)",
-      licenseNumber: "DL-21-2024-004822",
+      label: "Form 21 — Biological Drugs Licence",
+      licenseNumber: "UP-LKO-21-2024-004822",
       licenseHolder: "Rajesh Verma",
-      licenseType: "Retail Drug License — Form 21 (Schedule C & C(1) Drugs)",
+      licenseType: "Retail Drug Licence — Form 21 (Rule 61(2))",
       issuingAuthority:
-        "Office of the Licensing Authority, Food Safety & Drug Administration, Lucknow Division, Uttar Pradesh – 226001, India",
+        "Assistant Commissioner (Drug), Food Safety & Drug Administration, Lucknow Division, Uttar Pradesh – 226001",
       issueDate: "01 Apr 2024",
       validUntil: "31 Mar 2029",
       lastUpdated: "31 Dec 2026",
