@@ -11,9 +11,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "CityCare Pharmacy — Trusted Health Partner",
+  title: "CityCare Pharmacy — Taramandal, Gorakhpur",
   description:
-    "Authorized retail pharmacy offering genuine medicines, registered pharmacist guidance, drug licence verification, and quality healthcare essentials.",
+    "Authorized retail pharmacy serving Taramandal, Gorakhpur, Uttar Pradesh with genuine medicines, registered pharmacist guidance, drug licence verification, and quality healthcare essentials.",
 };
 
 export default function RootLayout({

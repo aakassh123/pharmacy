@@ -157,6 +157,9 @@ export default function LicenseDetailsPage() {
                     {ph.name}
                   </h3>
                   <p className="text-[13.5px] text-[#64748B]">{ph.qualification}</p>
+                  <p className="text-[12.5px] font-medium text-[#145C45] mt-0.5">
+                    {ph.college}
+                  </p>
 
                   <span className="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-[#E8F7EF] px-3 py-1 text-[12px] font-bold text-[#145C45]">
                     <CheckCircle2 className="h-3.5 w-3.5" />
