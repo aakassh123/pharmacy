@@ -38,7 +38,7 @@
     position: relative;
   }
 
-  /* Vibrant full-site medicine flat-lay background clearly visible around edges */
+  /* Balanced full-site medicine flat-lay background — gently visible, calm behind text */
   body::before {
     content: "";
     position: fixed;
@@ -48,8 +48,8 @@
     background-image:
       linear-gradient(
         180deg,
-        rgba(248, 250, 249, 0.04) 0%,
-        rgba(248, 250, 249, 0.08) 100%
+        rgba(248, 250, 249, 0.30) 0%,
+        rgba(248, 250, 249, 0.36) 100%
       ),
       url("/images/bg-medicines.jpg");
     background-size: cover;
@@ -65,17 +65,17 @@
 .medical-hero-bg {
   background: linear-gradient(
     135deg,
-    rgba(255, 255, 255, 0.22) 0%,
-    rgba(248, 250, 249, 0.16) 45%,
-    rgba(232, 247, 239, 0.30) 100%
+    rgba(255, 255, 255, 0.52) 0%,
+    rgba(248, 250, 249, 0.46) 45%,
+    rgba(232, 247, 239, 0.56) 100%
   );
 }
 
 .medical-banner-bg {
   background: linear-gradient(
     135deg,
-    rgba(248, 250, 249, 0.20) 0%,
-    rgba(232, 247, 239, 0.30) 100%
+    rgba(248, 250, 249, 0.50) 0%,
+    rgba(232, 247, 239, 0.58) 100%
   );
 }
 
